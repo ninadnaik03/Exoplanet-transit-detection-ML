@@ -47,3 +47,8 @@ This is expected for a baseline approach and highlights the challenges of exopla
 
 ## Tools Used
 Python, NumPy, Pandas, Matplotlib, Scikit-learn
+
+
+## Offline benchmark
+
+See [BENCHMARK.md](BENCHMARK.md) for the reproducible evaluation pipeline, model comparison, and local test instructions.
